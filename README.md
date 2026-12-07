@@ -102,7 +102,8 @@ A production-ready VPN application used by real users.
 ## 📫 Contact Me
 
 📧 Email: tunkyawsoeluci@gmail.com  
-🔗 GitHub: https://github.com/JensenTun  
+🔗 GitHub: https://github.com/JensenTun
+🔗 portfolio: https://jensen-portfolio-kappa.vercel.app/
 
 💬 Feel free to reach out for collaboration or opportunities!
 
